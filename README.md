@@ -16,6 +16,7 @@ Both run on Supabase (Postgres with row-level security and pgvector, about 160 D
 ### Public work
 
 - [http2amqp](https://github.com/dougwatson/http2amqp): a high-throughput HTTP to RabbitMQ gateway in Go, and [http2amqp-rust](https://github.com/dougwatson/http2amqp-rust), the same gateway in Rust.
+- [goRunner](https://github.com/adt-automation/goRunner): a load-testing and task automation tool in Go that I wrote at ADT, open-sourced under ADT's account.
 - [paillier](https://github.com/dougwatson/paillier): homomorphic encryption in Go.
 - [gige](https://github.com/dougwatson/gige): a pure Go implementation of part of the GigE Vision camera protocol.
 - [gocoderio](https://github.com/gocoderio): an in-browser Go environment built on WebAssembly.
