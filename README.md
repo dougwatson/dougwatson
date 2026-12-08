@@ -19,5 +19,5 @@ Both run on Supabase (Postgres with row-level security and pgvector, about 160 D
 - [goRunner](https://github.com/adt-automation/goRunner): a load-testing and task automation tool in Go that I wrote at ADT, open-sourced under ADT's account.
 - [paillier](https://github.com/dougwatson/paillier): homomorphic encryption in Go.
 - [gige](https://github.com/dougwatson/gige): a pure Go implementation of part of the GigE Vision camera protocol.
-- [gocoderio](https://github.com/gocoderio): an in-browser Go environment built on WebAssembly.
+- [GoCoder](https://gocoder.io): write and run Go in the browser, offline. A Go interpreter compiled to WebAssembly on a patched Go toolchain. [Try it](https://gocoder.io/app/); source at [gocoderio](https://github.com/gocoderio).
 
