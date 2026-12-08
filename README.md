@@ -2,6 +2,8 @@
 
 Lead Software engineer. I write software for CaseReader, the legal AI startup. My background is Go and C on Linux; these days it is mostly TypeScript, postscript, with Rust on the side, working with AI coding agents.
 
+I treat the agent like a fast junior engineer with production access. I provide it a written rulebook, Claude can only act through scripts I wrote that enforce the rules, and code ships through the same test-then-production gates a team would use. Every time it gets something wrong, the incident goes into the rulebook, so the same mistake is harder to make twice. I decide what gets built, review the changes, and closely control every schema change and production deploy.
+
 ### What the green squares are
 
 Almost all of my activity in the last year is in two private repositories:
