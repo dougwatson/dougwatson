@@ -9,7 +9,7 @@ I run the agent like a fast mid-level dev with production access. I provide it a
 Almost all of my activity in the last year is in two private repositories:
 
 - **[CaseReader Pro](https://casereader.pro)** reads a law firm's correspondence and documents for each matter, tracks deadlines and positions, and drafts replies with their sources checked. It is also a connector in Claude's Connectors Directory, so a lawyer can work on a matter from inside Claude.
-- **[CaseReader](https://casereader.ai)** turns a law student's syllabus, slides and lecture recordings into case briefs, outlines and quizzes. It is on the web and the [App Store](https://apps.apple.com/us/app/case-reader-law-school-ai/id6757643966).
+- **[CaseReader](https://casereader.ai)** turns a law student's syllabus, slides and lecture recordings into case briefs, outlines and quizzes. It is on the web and the [App Store](https://apps.apple.com/us/app/case-reader-law-school-ai/id6757643966). Students at 40 law schools, including Stanford, NYU and the University of Texas, have imported their courses into it from Canvas, Brightspace or Blackboard.
 
 Both run on Supabase (Postgres with row-level security and pgvector, about 160 Deno edge functions) and Cloudflare, with a React frontend. I write direct Claude Code for most of the writing and review every change.
 
