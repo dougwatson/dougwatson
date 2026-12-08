@@ -1,6 +1,6 @@
 ## Doug Watson
 
-Founder and lead engineer of CaseReader. Thirty years of building software, mostly in Go and C on Linux, now mostly TypeScript, with Rust on the side, working with AI coding agents.
+Software engineer. I write software for CaseReader, a family-run legal AI startup. My background is Go and C on Linux; these days it is mostly TypeScript, with Rust on the side, working with AI coding agents.
 
 ### What the green squares are
 
