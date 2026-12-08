@@ -20,4 +20,3 @@ Both run on Supabase (Postgres with row-level security and pgvector, about 160 D
 - [gige](https://github.com/dougwatson/gige): a pure Go implementation of part of the GigE Vision camera protocol.
 - [gocoderio](https://github.com/gocoderio): an in-browser Go environment built on WebAssembly.
 
-Dallas, Texas.
