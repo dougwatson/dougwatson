@@ -2,8 +2,6 @@
 
 Software Engineer. I write for CaseReader, the legal AI startup. My background is Go and C on Linux; these days it is mostly TypeScript and Postgres, with Rust on the side, working with AI coding agents.
 
-I run the agent like a fast mid-level dev with production access. I provide it a strict rulebook, the agent can only act through shell scripts I wrote that enforce the rules, and code ships through the same test-then-production gates a team would use. Every time it gets something wrong, the incident goes into the rulebook, so the same mistake is harder to make twice. I decide what gets built, review the changes, and closely control every schema change and production deploy.
-
 ### What the green squares are
 
 Almost all of my activity in the last year is in two private repositories:
