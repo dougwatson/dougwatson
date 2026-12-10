@@ -1,6 +1,6 @@
 ## Doug Watson
 
-Software Engineer. I write for CaseReader, the legal AI startup. My background is Go and C on Linux; these days it is mostly TypeScript and Postgres, with Rust on the side, working with AI coding agents.
+Software Engineer. I write the code behind CaseReader, the legal AI startup. My background is Go and C on Linux; these days it is mostly TypeScript and Postgres, with Rust on the side, working with AI coding agents.
 
 ### What the green squares are
 
